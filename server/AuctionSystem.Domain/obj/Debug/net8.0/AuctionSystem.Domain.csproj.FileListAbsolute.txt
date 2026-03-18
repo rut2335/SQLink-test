@@ -1,0 +1,11 @@
+D:\רות שלזינגר\server\AuctionSystem.Domain\obj\Debug\net8.0\AuctionSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\רות שלזינגר\server\AuctionSystem.Domain\obj\Debug\net8.0\AuctionSystem.Domain.AssemblyInfoInputs.cache
+D:\רות שלזינגר\server\AuctionSystem.Domain\obj\Debug\net8.0\AuctionSystem.Domain.AssemblyInfo.cs
+D:\רות שלזינגר\server\AuctionSystem.Domain\obj\Debug\net8.0\AuctionSystem.Domain.csproj.CoreCompileInputs.cache
+D:\רות שלזינגר\server\AuctionSystem.Domain\bin\Debug\net8.0\AuctionSystem.Domain.deps.json
+D:\רות שלזינגר\server\AuctionSystem.Domain\bin\Debug\net8.0\AuctionSystem.Domain.dll
+D:\רות שלזינגר\server\AuctionSystem.Domain\bin\Debug\net8.0\AuctionSystem.Domain.pdb
+D:\רות שלזינגר\server\AuctionSystem.Domain\obj\Debug\net8.0\AuctionSystem.Domain.dll
+D:\רות שלזינגר\server\AuctionSystem.Domain\obj\Debug\net8.0\refint\AuctionSystem.Domain.dll
+D:\רות שלזינגר\server\AuctionSystem.Domain\obj\Debug\net8.0\AuctionSystem.Domain.pdb
+D:\רות שלזינגר\server\AuctionSystem.Domain\obj\Debug\net8.0\ref\AuctionSystem.Domain.dll

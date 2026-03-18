@@ -1,0 +1,32 @@
+<div class="container">
+  <h1>מכירות פומביות פעילות</h1>
+
+  <div class="auction-grid">
+    @for (item of auctions; track item.id) {
+      <div class="auction-card" [class.closed]="item.status === 'Closed'">
+        <div class="card-header">
+          <h3>{{ item.title }}</h3>
+          <span class="status-badge">{{ item.status }}</span>
+        </div>
+
+        <p class="description">{{ item.description }}</p>
+
+        <div class="price-info">
+          <span class="label">מחיר נוכחי:</span>
+          <span class="price">{{ item.currentPrice | currency:'ILS':'symbol' }}</span>
+        </div>
+
+        <div class="time-info">
+          <span class="label">מסתיים ב:</span>
+          <span class="time">{{ item.endTime | date:'shortTime' }}</span>
+        </div>
+
+        <button [routerLink]="['/auction', item.id]" class="btn-detail">
+          {{ item.status === 'Active' ? 'הגש הצעה' : 'צפה בפרטים' }}
+        </button>
+      </div>
+    } @empty {
+      <p>אין מכירות פעילות כרגע...</p>
+    }
+  </div>
+</div>

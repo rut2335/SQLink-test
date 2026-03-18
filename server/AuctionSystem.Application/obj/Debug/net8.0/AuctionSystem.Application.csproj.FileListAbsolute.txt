@@ -1,0 +1,15 @@
+D:\רות שלזינגר\server\AuctionSystem.Application\obj\Debug\net8.0\AuctionSystem.Application.csproj.AssemblyReference.cache
+D:\רות שלזינגר\server\AuctionSystem.Application\obj\Debug\net8.0\AuctionSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\רות שלזינגר\server\AuctionSystem.Application\obj\Debug\net8.0\AuctionSystem.Application.AssemblyInfoInputs.cache
+D:\רות שלזינגר\server\AuctionSystem.Application\obj\Debug\net8.0\AuctionSystem.Application.AssemblyInfo.cs
+D:\רות שלזינגר\server\AuctionSystem.Application\obj\Debug\net8.0\AuctionSystem.Application.csproj.CoreCompileInputs.cache
+D:\רות שלזינגר\server\AuctionSystem.Application\bin\Debug\net8.0\AuctionSystem.Application.deps.json
+D:\רות שלזינגר\server\AuctionSystem.Application\bin\Debug\net8.0\AuctionSystem.Application.dll
+D:\רות שלזינגר\server\AuctionSystem.Application\bin\Debug\net8.0\AuctionSystem.Application.pdb
+D:\רות שלזינגר\server\AuctionSystem.Application\bin\Debug\net8.0\AuctionSystem.Domain.dll
+D:\רות שלזינגר\server\AuctionSystem.Application\bin\Debug\net8.0\AuctionSystem.Domain.pdb
+D:\רות שלזינגר\server\AuctionSystem.Application\obj\Debug\net8.0\AuctionS.D998E12C.Up2Date
+D:\רות שלזינגר\server\AuctionSystem.Application\obj\Debug\net8.0\AuctionSystem.Application.dll
+D:\רות שלזינגר\server\AuctionSystem.Application\obj\Debug\net8.0\refint\AuctionSystem.Application.dll
+D:\רות שלזינגר\server\AuctionSystem.Application\obj\Debug\net8.0\AuctionSystem.Application.pdb
+D:\רות שלזינגר\server\AuctionSystem.Application\obj\Debug\net8.0\ref\AuctionSystem.Application.dll

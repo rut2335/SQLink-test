@@ -1,0 +1,67 @@
+<div class="container" *ngIf="auction; else loading">
+  <a routerLink="/" class="back-link">← חזרה לכל המכירות</a>
+
+  <div class="layout-grid">
+    <div class="main-details">
+      <div class="header-box" [class.closed]="auction?.status === 'Closed'">
+        <h1>{{ auction?.title }}</h1>
+        <span class="badge">{{ auction?.status }}</span>
+      </div>
+
+      <p class="desc">{{ auction?.description }}</p>
+
+      <div class="price-box">
+        <span>מחיר נוכחי:</span>
+        <h2>{{ auction?.currentPrice | currency:'ILS':'symbol' }}</h2>
+      </div>
+
+      <div class="bid-form" *ngIf="auction?.status === 'Active'">
+        <h3>הגש הצעה חדשה</h3>
+
+        <div class="form-group">
+          <label>שם המציע:</label>
+          <input type="text" [(ngModel)]="bidderName" placeholder="הכנס את שמך">
+        </div>
+
+        <div class="form-group">
+          <label>סכום (₪):</label>
+          <input type="number" [(ngModel)]="bidAmount">
+          <div class="validation-hint" *ngIf="auction && bidAmount !== null && bidAmount <= auction.currentPrice">
+            הסכום חייב להיות גבוה מ-{{ auction.currentPrice | currency:'ILS':'symbol' }}
+          </div>
+        </div>
+
+        <button class="btn-submit" (click)="submitBid()" [disabled]="isBidInvalid()">שלח הצעה</button>
+        <div class="message" *ngIf="message" [class.error]="isError">
+          {{ message }}
+        </div>
+      </div>
+
+      <div class="closed-message" *ngIf="auction?.status === 'Closed'">
+        המכירה נסגרה. לא ניתן להגיש הצעות נוספות.
+      </div>
+    </div>
+
+    <div class="bid-history">
+      <h3>היסטוריית הצעות ({{ auction?.bids?.length || 0 }})</h3>
+
+      <div class="history-list">
+        @for (bid of auction?.bids; track bid.createdAt) {
+        <div class="bid-item">
+          <div class="bid-info">
+            <strong>{{ bid.bidderName }}</strong>
+            <span class="time">{{ bid.createdAt | date:'shortTime' }}</span>
+          </div>
+          <div class="bid-amount">{{ bid.amount | currency:'ILS':'symbol' }}</div>
+        </div>
+        } @empty {
+        <p class="no-bids">עדיין אין הצעות. היה הראשון להציע!</p>
+        }
+      </div>
+    </div>
+  </div>
+</div>
+
+<ng-template #loading>
+  <div class="loading">טוען נתוני מכירה...</div>
+</ng-template>

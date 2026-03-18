@@ -1,0 +1,51 @@
+.container { padding: 20px; font-family: sans-serif; }
+
+.auction-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.auction-card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+  background: white;
+
+  &:hover { transform: translateY(-5px); }
+  &.closed { opacity: 0.7; border-color: #ffcccc; background: #fafafa; }
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  h3 { margin: 0; color: #333; }
+}
+
+.status-badge {
+  background: #e1f5fe;
+  color: #01579b;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.price { font-size: 1.5rem; font-weight: bold; color: #2e7d32; }
+
+.btn-detail {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #1976d2;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  &:hover { background: #1565c0; }
+}
